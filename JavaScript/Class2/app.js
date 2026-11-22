@@ -66,6 +66,7 @@
 // Addition: marks1 + marks2 = result1
 // subtraction: marks1 - marks2 = result2
 // Division: marks1 / marks2 = result3
+
 // Multiplication: marks1 * marks2 = result 4
 
 
