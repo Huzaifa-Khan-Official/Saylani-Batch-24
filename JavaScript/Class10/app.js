@@ -46,7 +46,7 @@
 
 
 var food1 = ["chicken", "mutton", "beef"]
-var food2 = ["karhai", "pulao", 'qorma', "biryani", 'roll', 'tikka', "kabab", "mandi"]
+var food2 = ["karhai", "pulao", 'qorma', "bIrYaNi", 'rOLL', 'tIkKa', "kaBaB", "mAnDi"]
 
 // extracting character/parts from string
 // Huzaifa    ===> z
