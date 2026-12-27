@@ -23,3 +23,18 @@ for (var i = 0; i < sentence.length; i++) {
         break
     }
 }
+
+
+
+// Builtin JS find method
+
+var sentence1 = "Lahore is considered as IT hub of Pakistan. IT is considered as one of the most easiest way to earn money."
+
+document.write(sentence1.includes("IT", 25), "<br>")
+
+document.write(sentence1.indexOf("IT", 25), "<br>")
+document.write(sentence1.lastIndexOf("IT"),  "<br>")
+
+document.write(sentence1.replace("IT", "Tech"), "<br>")
+document.write(sentence1.replace(/IT/g, "Tech"), "<br>")
+document.write(sentence1.replaceAll("IT", "Tech"), "<br>")
